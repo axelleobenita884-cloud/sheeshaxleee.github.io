@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOR AUDREY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="hearts"></div>
+<button id="mute" title="Music">🎵</button>
+<audio id="music" loop></audio>
+
+<!-- PAGE 1: ENVELOPE -->
+<section class="page active" id="p1">
+  <p class="hint">A letter for you…</p>
+  <div class="scene"><div class="env" id="env">
+    <div class="letter-peek"></div>
+    <div class="flap"></div>
+    <button class="seal" id="openBtn" aria-label="Open letter">♥</button>
+  </div></div>
+  <p class="hint small">tap the heart seal</p>
+</section>
+
+<!-- PAGE 2: LETTER SPREAD -->
+<section class="page" id="p2">
+  <div class="book">
+    <div class="side left"><div id="letter"></div></div>
+    <div class="side right">
+      <div class="frame"><img id="photo" alt=""><span id="ph">📷<br>put your photo / sticker<br>in assets/photo.jpg</span></div>
+      <button class="btn" id="flowerBtn">🌹 Open your surprise</button>
+    </div>
+  </div>
+  <button class="btn next" id="nextBtn">Continue →</button>
+</section>
+
+<!-- PAGE 3: APOLOGY -->
+<section class="page" id="p3">
+  <h1 id="ask">Will you accept my apology?</h1>
+  <div class="choices"><button class="btn yes" id="yes">Yes 💖</button><button class="btn no" id="no">No</button></div>
+</section>
+
+<!-- PAGE 4: YES -->
+<section class="page" id="p4"><h1 class="big">I love Youu</h1></section>
+
+<!-- BOUQUET -->
+<div id="bq"><canvas id="cv"></canvas><button class="btn" id="bqClose">✕ Close</button></div>
+<script src="script.js"></script>
+</body></html>
